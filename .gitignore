@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+backend/*.db
+backend/*.db-*
+backend/uploads/
+backend/*.exe
+.env
+demo/*.mp4
+demo/*.webm
